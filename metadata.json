@@ -1,0 +1,6 @@
+{
+  "name": "De Bekens View Hotel",
+  "description": "Comfortable stay and affordable luxury at De Bekens View Hotel. Explore our well-equipped rooms, gallery, and reserve directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
